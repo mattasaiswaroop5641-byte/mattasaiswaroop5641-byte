@@ -1,21 +1,142 @@
-# 💫 About Me:
-🔭 I’m currently working on: Building GSS (Genuine Smart System), a custom voice-activated AI assistant, and polishing my manual testing skills for my Fiverr services.<br><br>👯 I’m looking to collaborate on: Open-source automation testing projects or any software quality assurance (QA) initiatives that involve AI integration.<br><br>🤝 I’m looking for help with: Advanced Selenium scripting and mastering AI-driven testing tools to stay ahead of future industry trends.<br><br>🌱 I’m currently learning: Automation testing frameworks and refining my knowledge of the software development life cycle (SDLC) as I wrap up my BCA.<br><br>💬 Ask me about: Software testing methodologies, my experience at Vignan University, or why I think AI is the future of QA.<br><br>⚡ Fun fact: When I’m not debugging or testing code, you can find me in a train simulator—I’m a huge fan of Train Sim World and Derail Valley!
+# Hi, I'm Sai Swaroop 👋
 
+### AI & Full-Stack Developer | MCA Student | Software Developer
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sai swaroop) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mattasaiswaroop5641@gmail.com) 
+I build software applications that combine **Artificial Intelligence, full-stack development, and intelligent automation**.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![Apache Hive](https://img.shields.io/badge/Apache%20Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mattasaiswaroop5641-byte&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=mattasaiswaroop5641-byte&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mattasaiswaroop5641-byte&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I'm passionate about developing practical AI-powered systems, exploring local language models, designing scalable applications, and turning ideas into functional software.
+
+- 🔭 **Currently working on:** GSS (Genuine Smart System), a custom AI-powered personal assistant.
+- 🧠 **Exploring:** Local LLMs, AI agents, voice-based interaction, and intelligent automation.
+- 💻 **Building:** Full-stack web applications and real-time software systems.
+- 🌱 **Currently learning:** Advanced AI engineering, software architecture, and automation testing.
+- 🧪 **Interested in:** Software Quality Assurance, Selenium, API testing, and reliable application development.
+- 🎓 **Education:** Master of Computer Applications (MCA).
+- 🤝 **Open to:** AI development, full-stack development, and open-source collaborations.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=mattasaiswaroop5641-byte&icon=2&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/MATTA GNANA SAI SWARUP) 
+## 🚀 Featured Projects
 
-  
+### 1. GSS – Genuine Smart System
+
+**An AI-powered personal assistant project.**
+
+Developing a custom AI assistant focused on privacy, local processing, voice interaction, and intelligent automation.
+
+- Integration of open-source language models.
+- Local AI inference using Ollama.
+- Voice interaction with multiple language and voice options.
+- AI-powered coding assistance.
+- Computer vision and OCR integration.
+- Exploring intelligent desktop automation.
+
+**Technologies:** Python, FastAPI, Ollama, Llama, OpenCV, RapidOCR, SQLite.
+
+### 2. Shadow Chat
+
+**A real-time messaging and community platform.**
+
+A full-stack communication application focused on messaging, user authentication, and community-based interactions.
+
+- Real-time messaging using WebSockets.
+- User authentication and session management.
+- Conversation and participant management.
+- Community and invitation features.
+- React and TypeScript frontend.
+- Python backend and MongoDB integration.
+
+**Technologies:** React, TypeScript, FastAPI, MongoDB, WebSockets, JWT.
+
+### 3. ShadowPad
+
+**A web-based software application.**
+
+A deployed web application demonstrating practical full-stack development.
+
+- Web application development.
+- Frontend and backend integration.
+- Database-backed application architecture.
+
+**Live Project:** https://shadowpad.onrender.com
+
+### 4. Secure Online Examinations
+
+**An online examination system project.**
+
+A software development project focused on online examination workflows.
+
+**Repository:** https://github.com/mattasaiswaroop5641-byte/Secure-Online-Examinations
+
+---
+
+## 💻 Technical Skills
+
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+### Frontend Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Backend Development
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+
+### Artificial Intelligence & Machine Learning
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+### Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Software Testing & Quality Assurance
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
+
+### Developer Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mattasaiswaroop5641-byte&show_icons=true&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=mattasaiswaroop5641-byte&theme=dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mattasaiswaroop5641-byte&layout=compact&theme=github_dark&hide_border=true)
+
+---
+
+## 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mattasaiswaroop5641-byte)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mattasaiswaroop5641@gmail.com)
+
+📧 **Email:** mattasaiswaroop5641@gmail.com
+
+---
+
+## ⚡ Beyond Coding
+
+When I'm not developing software or experimenting with AI, I enjoy railway simulation games, especially **Train Sim World** and **Derail Valley**.
+
+I believe the best way to learn software engineering is to build real projects, experiment with new technologies, understand failures, and continuously improve.
+
+**Build. Experiment. Learn. Improve.** 🚀
