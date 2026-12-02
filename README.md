@@ -119,7 +119,7 @@ A software development project focused on online examination workflows.
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=mattasaiswaroop5641-byte&show_icons=true&theme=github_dark&hide_border=true" height="180" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mattasaiswaroop5641-byte&layout=compact&theme=github_dark&hide_border=true" height="180" alt="Top Languages" />
+  
 </p>
 
 <p align="center">
