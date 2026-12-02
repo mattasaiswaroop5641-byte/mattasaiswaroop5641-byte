@@ -114,13 +114,18 @@ A software development project focused on online examination workflows.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mattasaiswaroop5641-byte&show_icons=true&theme=github_dark&hide_border=true)
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=mattasaiswaroop5641-byte&show_icons=true&theme=github_dark&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mattasaiswaroop5641-byte&layout=compact&theme=github_dark&hide_border=true" height="180" alt="Top Languages" />
+</p>
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=mattasaiswaroop5641-byte&theme=dark&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mattasaiswaroop5641-byte&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mattasaiswaroop5641-byte&layout=compact&theme=github_dark&hide_border=true)
 
 ---
 
